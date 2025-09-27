@@ -1,0 +1,3 @@
+/home/agent9/CLionProjects/CommEx4/cmake-build-debug/CMakeFiles/CommEx4.dir
+/home/agent9/CLionProjects/CommEx4/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/agent9/CLionProjects/CommEx4/cmake-build-debug/CMakeFiles/rebuild_cache.dir
